@@ -284,7 +284,7 @@ with st.sidebar:
             "openai:gpt-5.4",
             "openai:gpt-5.5",
             "openai:gpt-4.1",
-            "groq:qwen/qwen3-32b",
+            "groq:qwen//qwen3.6-27b",
         ],
         index=0,
         help="Notebook 1: customizing the deep agent's model "
